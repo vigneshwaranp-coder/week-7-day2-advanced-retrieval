@@ -1,0 +1,9 @@
+Remote Work Policy
+
+## Remote Work Rules
+Policy code IT-WFH-02. Eligible employees may work from home up to 2 days per week with team-lead approval.
+Remote work requests must be recorded by the previous working day. Team coverage and customer commitments take priority.
+
+## Remote Access Security
+Employees working remotely must connect through the company VPN and use multi-factor authentication.
+Company devices must be locked when unattended. Confidential files must not be stored on personal devices.

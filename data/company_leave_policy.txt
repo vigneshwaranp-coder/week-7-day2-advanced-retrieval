@@ -1,0 +1,18 @@
+Company Leave Policy
+
+## Casual Leave
+Policy code HR-CL-012. Employees receive 12 casual leave days per calendar year for urgent personal matters.
+An employee may take up to 3 consecutive casual leave days at one time. Submit the request at least 3 working days in advance.
+Unused casual leave cannot be carried forward to the next calendar year and is not paid out.
+
+## Sick Leave
+Policy code HR-SL-010. Employees receive 10 sick leave days per calendar year.
+A medical certificate is required when illness keeps an employee away from work for more than 2 consecutive working days.
+
+## Annual Leave
+Policy code HR-AL-018. Employees receive 18 annual leave days per calendar year.
+Up to 5 unused annual leave days may be carried forward, with manager approval.
+
+## Notice Period
+Policy code HR-NOTICE-030. The standard employee notice period is 30 calendar days.
+A shorter notice period requires written approval from Human Resources and the reporting manager.

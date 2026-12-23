@@ -1,0 +1,11 @@
+Question,Hit@3 without rewrite,Hit@3 with rewrite,Raw latency (ms),Rewrite latency (ms),Extra latency (ms),Expected source,Expected section
+wfh rules?,Y,Y,31.35,100.18,68.83,remote_work_policy.txt,Remote Work Rules
+notice period?,Y,Y,18.55,68.76,50.22,company_leave_policy.txt,Notice Period
+CL limit?,Y,Y,17.06,75.9,58.84,company_leave_policy.txt,Casual Leave
+hotel cap?,Y,Y,18.09,70.53,52.44,business_travel_policy.txt,Hotel Limit
+expense deadline?,Y,Y,15.94,76.32,60.38,employee_expense_guide.txt,Claim Submission
+medical note?,N,N,17.59,74.08,56.49,company_leave_policy.txt,Sick Leave
+MFA?,Y,Y,11.69,71.58,59.89,information_security_policy.txt,Account Access
+laptop lost?,Y,Y,16.27,68.12,51.85,information_security_policy.txt,Security Incident Reporting
+annual carry-over?,N,N,13.4,71.85,58.45,company_leave_policy.txt,Annual Leave
+travel approval?,Y,Y,13.64,69.52,55.87,business_travel_policy.txt,Travel Approval

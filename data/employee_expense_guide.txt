@@ -1,0 +1,12 @@
+Employee Expense Guide
+
+## Claim Submission
+Policy code FIN-EXP-015. Expense claims and itemised receipts must be submitted within 15 calendar days after the trip or expense.
+Approved claims are normally processed during the next scheduled reimbursement cycle.
+
+## Meal Allowance
+Policy code FIN-MEAL-1200. Meals during approved business travel are reimbursed up to 1200 rupees per day.
+Alcohol and personal entertainment are not reimbursable.
+
+## High Value Expenses
+Any single expense above 5000 rupees requires manager approval and a clear business purpose.

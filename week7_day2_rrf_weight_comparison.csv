@@ -1,0 +1,4 @@
+BM25 weight,Vector weight,Hybrid Hit@3
+0.3,0.7,1.0
+0.5,0.5,1.0
+0.7,0.3,0.75

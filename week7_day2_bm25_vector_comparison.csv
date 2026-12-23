@@ -1,0 +1,13 @@
+Question type,Question,BM25 hit,Vector hit,Expected source,Expected section
+exact,"Under HR-CL-012, how many casual leave days are provided per year?",Y,Y,company_leave_policy.txt,Casual Leave
+exact,What is the maximum consecutive leave under HR-CL-012?,Y,Y,company_leave_policy.txt,Casual Leave
+exact,What is the reimbursement submission deadline in FIN-EXP-015?,Y,Y,employee_expense_guide.txt,Claim Submission
+exact,How much is the daily meal allowance under FIN-MEAL-1200?,Y,Y,employee_expense_guide.txt,Meal Allowance
+exact,What is the hotel cap under TR-HOTEL-6000?,Y,Y,business_travel_policy.txt,Hotel Limit
+exact,Which authentication control is required under SEC-MFA-001?,Y,Y,information_security_policy.txt,Account Access
+meaning,How should I request a few days off for an urgent personal matter?,Y,Y,company_leave_policy.txt,Casual Leave
+meaning,"If I am unwell for several days, what proof should I provide?",N,Y,company_leave_policy.txt,Sick Leave
+meaning,What happens to unused yearly vacation at the end of the year?,N,Y,company_leave_policy.txt,Annual Leave
+meaning,Can I buy business travel tickets before my manager approves?,Y,Y,business_travel_policy.txt,Travel Approval
+meaning,What should I do if my work laptop goes missing?,Y,Y,information_security_policy.txt,Security Incident Reporting
+meaning,Can I claim restaurant costs from my own holiday?,N,Y,employee_expense_guide.txt,Meal Allowance

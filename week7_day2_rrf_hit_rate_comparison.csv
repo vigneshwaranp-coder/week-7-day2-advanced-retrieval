@@ -1,0 +1,4 @@
+Retriever,Hit@3
+BM25,0.75
+Vector,1.0
+Hybrid RRF (BM25 weight 0.3),1.0

@@ -1,0 +1,4 @@
+Strategy,Hit@3,Latency (ms),Cost
+Raw question,0.8,18.833570000151667,$0.00 (local embedding)
+Query rewriting + RRF,0.8,84.32832999997117,$0.00 (local rewrite)
+HyDE,0.8,27.879240000129357,$0.00 (local hypothetical text)

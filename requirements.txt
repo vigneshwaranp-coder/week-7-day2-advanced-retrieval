@@ -1,0 +1,8 @@
+rank-bm25
+sentence-transformers
+qdrant-client
+numpy
+pandas
+tiktoken
+openai
+pytest

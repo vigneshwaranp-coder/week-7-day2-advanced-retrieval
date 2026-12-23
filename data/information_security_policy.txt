@@ -1,0 +1,9 @@
+Information Security Policy
+
+## Account Access
+Policy code SEC-MFA-001. Multi-factor authentication is required for company email, file storage and business applications.
+Passwords must not be shared. Unexpected attachments and suspicious messages should be reported to the security team.
+
+## Security Incident Reporting
+A lost company laptop or suspected data incident must be reported to IT security immediately.
+Employees should preserve relevant messages and avoid deleting potential evidence.
